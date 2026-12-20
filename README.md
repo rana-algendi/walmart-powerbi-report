@@ -72,7 +72,7 @@ A multi-page Power BI report analysing weekly sales across 45 Walmart stores fro
 ```
 walmart-powerbi-report/
 ├── Walmart_task_pbix.pbix      # Power BI report
-├── Walmart_task_PDF1.pdf       # PDF export of all pages
+├── Walmart_task_PDF.pdf       # PDF export of all pages
 ├── Walmart.csv                 # Original dataset
 ├── Walmart_clean.csv           # Cleaned dataset (ISO dates, Year, Month, IsHoliday)
 ├── images/                     # Screenshots used in this README
